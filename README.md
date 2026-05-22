@@ -1,6 +1,6 @@
-# LDR-MD
+# FLDR-MD
 
-This repository contains training and generation code for LDR-MD. a closed-loop framework that integrates fragment-aware latent diffusion, Pareto-guided multi-objective reinforcement learning, and molecular dynamics-based binding validation for end-to-end molecular design with experimental validation.
+This repository contains training and generation code for FLDR-MD. a closed-loop framework that integrates fragment-aware latent diffusion, Pareto-guided multi-objective reinforcement learning, and molecular dynamics-based binding validation for end-to-end molecular design with experimental validation.
 
 ## Requirements
 * Python==3.10.8
