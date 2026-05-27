@@ -182,6 +182,9 @@ ymlFile=$path'/input_data/params.yml'
 nohup python3 generation.py ${ymlFile} --N 5 --k 10000 --gpu 0 --n_jobs 24 > $path'/generate.log' &
 ```
 
+## MD 
+You can find MD topology and coordinates [here](https://doi.org/10.5281/zenodo.20406210)
+
 ## Acknowledgement
 The code is based on the following repositories:
 ```
